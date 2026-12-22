@@ -3,1028 +3,1033 @@
   "providerId": "tcgdex",
   "gameId": "pokemon",
   "sourceKind": "tcgdex-cards-database",
-  "datasetVersion": "2026-10-23.2",
-  "sourceRevision": "cbddf7e54033b1b58e44af1049c88832e55b94d0",
+  "datasetVersion": "2026-12-22.1",
+  "sourceRevision": "03ccd89777ab778e3be9bd97dc61a995fc0c56f3",
   "sets": [
     {
       "externalSetId": "2011bw",
       "cardCount": 12,
-      "sha256": "97db631bb7bab92c918296fed08f754e706de30873cd350b50676ab0ca36aafd"
+      "sha256": "e29f155fdf35604d662f1e6d3da1cecc6f8efc3cabdaa7a85283fb6280cde326"
     },
     {
       "externalSetId": "2012bw",
       "cardCount": 12,
-      "sha256": "3c6740cd745d2e61100bdaa8961277decee317ff4f84bdf5b84ecf11a78c5e16"
+      "sha256": "2731875972c4c9dc8bce439d3fe98b25e1efaef7bdc54b46c6180ad64ddaed8e"
     },
     {
       "externalSetId": "2013bw",
       "cardCount": 12,
-      "sha256": "e1ed5e25d491e933002419f5e26f47f055a528b10e035806d82fedce7de5197c"
+      "sha256": "de48d132f864b9aeeab0c194fbed31d7e1fa7b52a0b87f56603ab032b63fc155"
     },
     {
       "externalSetId": "2014xy",
       "cardCount": 12,
-      "sha256": "388b6fcc530d13aba6e72a00cc94aca1d4b7f523f0cbc9c9dca3ada351d20826"
+      "sha256": "a0d8d5d2d103ff4b66819da5573739a10d657b65c0d92fef3ff2a3f181b13efc"
     },
     {
       "externalSetId": "2015xy",
       "cardCount": 12,
-      "sha256": "6b21981a73a5e2486e874e25e4e173f18069125260618665a5801c1c5354f29a"
+      "sha256": "ec995e2965053c6b85e52e567304a7b0e3c4a1a9d42fa4a998c289b955021663"
     },
     {
       "externalSetId": "2016xy",
       "cardCount": 12,
-      "sha256": "25c5b7ddd4e5b7780f15bc5f36d2d7a7a4f5bdadc78b1171b3ae6d927d458714"
+      "sha256": "e050231989c90b9eb9121a4af73fb889b0ae060cb68b94d212a7ada3cb6a17d3"
     },
     {
       "externalSetId": "2017sm",
       "cardCount": 12,
-      "sha256": "ae10cd3d1e946a9606683aa6299acf19f63b164003ca7600a2e40e86af82bc2c"
+      "sha256": "79b0e1a22391e4d094232b76636956858c7002869a7f737e62198e9553ed2c36"
     },
     {
       "externalSetId": "2018sm",
       "cardCount": 12,
-      "sha256": "12b9e1a42b08b75f68bc789781b88d303e0d47d99c99cecc4303b9a04db61ac9"
+      "sha256": "e2397f3dd6acd89a37b8a2fc578551405b132a903b174d02648771816777ed31"
     },
     {
       "externalSetId": "2018sm-fr",
       "cardCount": 40,
-      "sha256": "d48225731e5d266838c97b43eecf9f55b06b1199fed002000dccac1fc1d4c8a7"
+      "sha256": "ab1950168f19f1843c290b3823dbe75befef82812f9607dab937c4b6370a991b"
     },
     {
       "externalSetId": "2019sm",
       "cardCount": 12,
-      "sha256": "5e694262ae8e25349032f4abc166801a823744e15f332a89ed89d59c2babdb26"
+      "sha256": "354b4b60006283eb894db4eb117a071efd5ff6c15a9165469653c2e8bb0cb999"
     },
     {
       "externalSetId": "2019sm-fr",
       "cardCount": 41,
-      "sha256": "75f48f3109b5d9b21e5c606fd5664f1e9f4d3e18676f57e638eab87b79f6c381"
+      "sha256": "fb6aad4ca7bda09c741563bf759f1acf7702c9f2a5b17fd8f23705cc943bbee4"
     },
     {
       "externalSetId": "2021swsh",
       "cardCount": 25,
-      "sha256": "06d3dcef72f8d5ee43455e2d1572509da5fb759a2a3bf1fdbecfff9f54b72ca4"
+      "sha256": "221fdc7dd4543161e7d4e2b93dd34a08da5f9ac77c02627fad70158e6abb9a44"
     },
     {
       "externalSetId": "2022swsh",
       "cardCount": 15,
-      "sha256": "0712d285a3a26e80522b87f8a2b3ab505efeee469ef1a06f3619252069d97e24"
+      "sha256": "a14e66d6f043468a05ce2389ebe5516bfb22838cdc72f72a6f76a9bf54b62aac"
     },
     {
       "externalSetId": "2023sv",
       "cardCount": 15,
-      "sha256": "1efcc1aeaf72318ebf802d33061cf01f7b4f62380869a7332b8a8a0c48c08fcf"
+      "sha256": "b1cdd7dfd6f70eca3f202f6130135ce3653036bc47acaaea7c4b540bff9b6e65"
     },
     {
       "externalSetId": "2024sv",
       "cardCount": 15,
-      "sha256": "43919078f930d8674ed35a22035713c9553ea2a83b14ce620c22cdff6175e4c0"
+      "sha256": "519bd112361b343ba4ef608f78202b19af9c6595d3e4e7caf8b809701b6ad511"
     },
     {
       "externalSetId": "30th",
       "cardCount": 161,
-      "sha256": "4212efa2cfd0aab8a1fc4ef0172a3ebe76884b6dc522d434bd1aa5fbe401263d"
+      "sha256": "eeae96a6052d7bee0028a59fd689a161bf3a9528279d5cb36e0d8b9ef927f440"
     },
     {
       "externalSetId": "30th-c",
       "cardCount": 30,
-      "sha256": "2a204eb55bd71bdc1081586c9ef4b8ba4ac965b04fae932cb59ad64c3ab3fce7"
+      "sha256": "5586a90c77575b8ca1027677f2211a9d80f5409f033a3c61fdefecf613d5b728"
     },
     {
       "externalSetId": "base1",
       "cardCount": 102,
-      "sha256": "99678e2d92a271dbf2af34f45afb8977dc43cc225f52d2893deb1c851f4bb8c3"
+      "sha256": "0f70867c21d82ac94daab9f797e4669099191c278fcb5d7bdcb3075541a69333"
     },
     {
       "externalSetId": "base2",
       "cardCount": 64,
-      "sha256": "9852ef2297bcfa35d2435a1c5840da70d5f93b8061033ca484fe18d27fa1a2e2"
+      "sha256": "98beb638c5fd04fe826d1f2aba3bbfb5381ec0d5e8910ab4f41e79462f5f150b"
     },
     {
       "externalSetId": "base3",
       "cardCount": 62,
-      "sha256": "dea107a88db96214d4ab37fc737bab47961c9fda5f5f396621908fd218363716"
+      "sha256": "8d72dceda8c1935ae9efd9c93d04f3d6addf68b864cd458c0d6890589f6d1a39"
     },
     {
       "externalSetId": "base4",
       "cardCount": 130,
-      "sha256": "f67001881378009ac47b71654d67b028ffc4eeafeeaaa6fef423232d94972cea"
+      "sha256": "a24c6736a7beab29d0aeb150ed1ba367f7543a1e22ab9c5a1fa1a3310edd6e39"
     },
     {
       "externalSetId": "base5",
       "cardCount": 83,
-      "sha256": "3e7a3e69ee370d8912cad2de81f4084f7b3db0e8ebccd0a6bc3d7e334b206ce2"
+      "sha256": "478d39af218edbd22c9e5503eae7545eba5d35b8fc91df005b4de8c3ed0ff707"
     },
     {
       "externalSetId": "basep",
       "cardCount": 53,
-      "sha256": "ac848eaa3a14376e921b6b9926b36c863569bd72243c648ea3e1ea7310833ff8"
+      "sha256": "c0d062c3b0896c6185a22ba69eb1d8dbb1d4b05d71e43cdbf2390e019e700e6c"
     },
     {
       "externalSetId": "bog",
       "cardCount": 9,
-      "sha256": "250429ce4e9fc17e96a12e4b1650c79cb20d022a19068cbceccb981fb91a38ee"
+      "sha256": "8a0b8da4a65d78b034e6ed4827fa46d2682f79dd1aa2d0d8149883f1092d5420"
     },
     {
       "externalSetId": "bw1",
       "cardCount": 115,
-      "sha256": "e3202e681e5e9e88014d8af7b3ec7112345f88a6920a1dbfad050b97967aa4fc"
+      "sha256": "fadea36cab140b93c151d60d9f836eb8ad241680d9365e4c045b15dda8355b04"
     },
     {
       "externalSetId": "bw10",
       "cardCount": 105,
-      "sha256": "13102f27419ffd1d742c738f608d9d3ae7bacbd4bbbd30763915b0d5dd2bf210"
+      "sha256": "9b31d843b7168ff8ddf5b8727d4954f0e803dc9c87131610e856eebcec22a21b"
     },
     {
       "externalSetId": "bw11",
       "cardCount": 140,
-      "sha256": "e8c30e61e14c2dc5fcaf4565440f8fab0cadb3a840f656a56dcced2cd47261f5"
+      "sha256": "4f5ad0d211b875ceceb844b14ea8660d4a819f24d89e72ee12f5c2048a2fbf3a"
     },
     {
       "externalSetId": "bw2",
       "cardCount": 98,
-      "sha256": "19dff7d915ac58b2295ac26ccdfa8b3cb81a2d2eac40782885dcd1319e1a410b"
+      "sha256": "cffcbd92df4a8d642556f69d331c79d230738ce87ee3ef39c1b480e13845b63f"
     },
     {
       "externalSetId": "bw3",
       "cardCount": 102,
-      "sha256": "57fa3ec23ce65ce96e1fc44ac27fbfad05560174bd699448629f58e0d9d37902"
+      "sha256": "8a325d6949a2174028b4f9eb864790342cf1d84a1d11363bf073ae75f77b7434"
     },
     {
       "externalSetId": "bw4",
       "cardCount": 103,
-      "sha256": "53744f1bf75590d6f048a6584af0989cfc531b16950a77b325d713681b6397b0"
+      "sha256": "e84fa2f58832a0fc1b56edfe2421e4da5f0fbbe4db74357500669d1560ed3cdb"
     },
     {
       "externalSetId": "bw5",
       "cardCount": 111,
-      "sha256": "208e1a3d40b617c6dd8f85167ae4ccec807ad16ec5756ed09e27910305e54e23"
+      "sha256": "c12756397be62b30bd05325e3a1cdeabb7045fa7780dfdc41eac4ba62295a16b"
     },
     {
       "externalSetId": "bw6",
       "cardCount": 128,
-      "sha256": "78fb9a84e1c811e433d6d7696d9d5cd158e8c706bcf02e5ef5882575b3c1756f"
+      "sha256": "b9033b183f9a7ebe044509554aada0dd27cd8813b9e6ce9db313425273ff4171"
     },
     {
       "externalSetId": "bw7",
       "cardCount": 153,
-      "sha256": "50e9b3f2a82a693ceff50aa4b504799099d58cf2a1f01464d7b8581fbe2533bf"
+      "sha256": "8c3f899b8f7e8053982913dc8e187806588d122eb6babb6537e7539ec5e3c151"
     },
     {
       "externalSetId": "bw8",
       "cardCount": 138,
-      "sha256": "650084cb2f4bc63498c0d47448f4def3b9b75174fd3c7d78dbcad6efeee5d12d"
+      "sha256": "4fc500e1ad3ded99f1923b0a77332841f19ea27cff71507c0a7280d286e16dcf"
     },
     {
       "externalSetId": "bw9",
       "cardCount": 122,
-      "sha256": "da1714cc2489c9c8c7ad153c2c19770b0f0154c79acaa74c9a7b7e7d23fbcbe2"
+      "sha256": "9df35ae2a32fbdf20023afd691e9945ea3ee3690b44d326a42233276196a8a3a"
     },
     {
       "externalSetId": "bwp",
       "cardCount": 101,
-      "sha256": "31e2bcc28d48df5ada9ee8b31bacf8218aa89bbed66b35e1282cbb0d8319ec3d"
+      "sha256": "62e804dee00033b65ed5c04d90cfc7908a5198065a7338bffa71f7c8a3340dd1"
     },
     {
       "externalSetId": "cel25",
       "cardCount": 25,
-      "sha256": "fccc40d3838e202854d703c70a8d136cdf060b462587934b17026d5a13ac4f91"
+      "sha256": "c0240a193c88812bb80a2f8fa30ded1c63d89cb9e8f89ef810c70c3952dc7b8c"
     },
     {
       "externalSetId": "cel25cc",
       "cardCount": 25,
-      "sha256": "709580c99f5479d814f794a3895a287c945f8980e5480578cc063d0a0c0e1482"
+      "sha256": "1f314d39b8fb7085e6892a53c3644e432a07f05aa25f49fab0730663983695e5"
     },
     {
       "externalSetId": "col1",
       "cardCount": 106,
-      "sha256": "69c50eac9f576e054115561110ebd705bdfc224b9b14965e005be0a487fd4bc3"
+      "sha256": "5a401fbde38e35ed9317b41f001efd37634af6bce21cb6d18cefc7dff8dd3dd5"
     },
     {
       "externalSetId": "dc1",
       "cardCount": 34,
-      "sha256": "28873992fe6fbbe1842958f48e80c0a8d4d1f7ee15ddcdf8ca919eb10d77fd43"
+      "sha256": "cd25eaa3742f5746e883cfd806dc078d4c6f50717232fa70c1928e051cb553a4"
     },
     {
       "externalSetId": "det1",
-      "cardCount": 19,
-      "sha256": "d242587112234d9d18fca50db2ae4e2e03e869466dac8610b8bfb992b661f942"
+      "cardCount": 18,
+      "sha256": "667d1699932726f54eda0d256dd9df5a6b36383fa5f647c974a71636fe60267a"
     },
     {
       "externalSetId": "dp1",
       "cardCount": 130,
-      "sha256": "329b8baaa509be95fd9a4c69176aa4b4d9e7f33d20b2bd37ecec9b946c561c26"
+      "sha256": "34b06d2dbce46b76337cb4780fef5c140b5520158bc0a95d20f7362a70fc6f6e"
     },
     {
       "externalSetId": "dp2",
       "cardCount": 124,
-      "sha256": "866244b0ecee9a046abc827a2b230c4fb1b646ae4027208b08453bacbc627f52"
+      "sha256": "f4dfc7ff240720612d4ed98f4bd270a114b4324a210355ba4a71c4eb9f418463"
     },
     {
       "externalSetId": "dp3",
       "cardCount": 132,
-      "sha256": "1075da2a0e2adcb5357f1f51f85a3ce0009a1b3426fba139dc8ff30eca41c9f5"
+      "sha256": "c99d9cf4948ed9809bf60b7fc1c584e232a0376068785552197546b528c95dfa"
     },
     {
       "externalSetId": "dp4",
       "cardCount": 106,
-      "sha256": "cc6896528a1bf3d68392aa53fcdb1a29cf37471fac43497381c6b1de69e67fad"
+      "sha256": "268337d332ad3d1961ca7ab0ead408c53a11ef8561673ee01c3e96fa7e490a6c"
     },
     {
       "externalSetId": "dp5",
       "cardCount": 100,
-      "sha256": "59f111f2da429bc057820443f7cc9b85eae6408cfa335bbea522603319558c5f"
+      "sha256": "61dc4068cc5b0590eabc711b923ada385a4e3bd4ffc22f86e4c1543af23f32af"
     },
     {
       "externalSetId": "dp6",
       "cardCount": 146,
-      "sha256": "8a620d8a30f16f44dfcfcb2e752586065849a201cafefbd392ccd211358a861d"
+      "sha256": "ac320d122ab27181ff8f373b28e90b20bcfdf069e9131bbd276217fa6e55bcc1"
     },
     {
       "externalSetId": "dp7",
       "cardCount": 106,
-      "sha256": "68bee541e9a9efbbd6f10cd1a18614ff5262880f72dc1f2b8164353d7de1e1c6"
+      "sha256": "4790ae108fbde34b85f15ae135d845360bc9408454bb561333ee2d6f0e45873f"
     },
     {
       "externalSetId": "dpp",
       "cardCount": 56,
-      "sha256": "a8a9329b762882c5886ea06bf6cf1a121d7f1ad89f8ffce4e4e46e93b1303bd9"
+      "sha256": "bf2c407dfb61288c32a1ceec54a671e91c7a2a8eb295fe773bfa109f158955c8"
     },
     {
       "externalSetId": "dv1",
       "cardCount": 21,
-      "sha256": "9ed9e0ab475e6472af20a8171b703b95cd5a922a4614a8e6fb8f65be2d41f81c"
+      "sha256": "88c261e1ebdbb2019eda0b15d8887f1762f0d8206fda12fcaf9c064ad56363fa"
     },
     {
       "externalSetId": "ecard1",
       "cardCount": 165,
-      "sha256": "aee1a4771c826e1b4d04997995d849707e00b1a539f4a5a84faf14e72db50158"
+      "sha256": "c3ab7445722e3928079e47f7016ffebdfa66ae56896130a34ace7ebfa7b16287"
     },
     {
       "externalSetId": "ecard2",
       "cardCount": 186,
-      "sha256": "b3aae5e5e2f3dd390414f09236bd3dd9fa0567fb40fe219f3ba9c7af4bfedf8b"
+      "sha256": "1aeffe57194faa4eb635b061d786215a30f06e6eff6c8a7f631981d2c951a0ae"
     },
     {
       "externalSetId": "ecard3",
       "cardCount": 182,
-      "sha256": "b37c74f2d4979dc9226195e01ee5342b5a10d23046fa2c60033464dda0abd855"
+      "sha256": "3f9bd98aa0cdb33346ff0b2e6b6dbfc4fb4bb631e68b6071cfb95a26d2957e3a"
     },
     {
       "externalSetId": "ex1",
       "cardCount": 109,
-      "sha256": "282750b8ea404bfe0cd311478c3c89505f0dd4715637be5aac8e98ae83887e5e"
+      "sha256": "5996f8bcd364dc25f2b0069416f67246192d4e8408f0a7cdb017f041f5e74584"
     },
     {
       "externalSetId": "ex10",
       "cardCount": 117,
-      "sha256": "99094320aba6110fa3725c2996a53db0bae0c3211a6c857a550b1efdffb467ed"
+      "sha256": "76ee33849b521b61bbd4ac280a8d1525ab8ffb674ade31196f5967130f3fcb85"
     },
     {
       "externalSetId": "ex11",
       "cardCount": 114,
-      "sha256": "d83990c85789d6e383fd6d1ad9084b0b8eec6495aa01c0be499f5b67725bdf14"
+      "sha256": "4f6a3f57861b98c293139cd3f53ee641202f5eac3d5c508b96c8ae6691aa5a2a"
     },
     {
       "externalSetId": "ex12",
       "cardCount": 93,
-      "sha256": "de33cad33d79f534ee4ef0c8f0621402a74f1e32e62a17ca0f1eb7001dbd6a68"
+      "sha256": "7ac379a45e7aad799826f5200c9bbc220e534d6ea3371b98b40fb008213f0356"
     },
     {
       "externalSetId": "ex13",
       "cardCount": 111,
-      "sha256": "d50c5f7f61fcf635b4bf2e7cce3a937c77c0905d5a8837474fdb6685024aafb2"
+      "sha256": "d6829d552e5e6608fc6eee06e11540ea3deb79ed7157badb3249700fa09a1344"
     },
     {
       "externalSetId": "ex14",
       "cardCount": 100,
-      "sha256": "8a9af48e0fe4e937373c29215cd45f96ad0eabef4019671332d3c95c788e5036"
+      "sha256": "c8c3b3e1bc5c2f7124c5372d0ced587e46221c56fb77b7f42f493858dbc0a664"
     },
     {
       "externalSetId": "ex15",
       "cardCount": 101,
-      "sha256": "0afa1658f077f9389cdd71534b4569cb8691bd8da133f580432011cb18d8e12e"
+      "sha256": "35d93830f3ff5ae90174fad2f2c58794ef7210dc289ff701822f465cf7b67680"
     },
     {
       "externalSetId": "ex16",
       "cardCount": 108,
-      "sha256": "c4ae9a2fc6ac08382c66d887c047400463c05112da38faa2bcfef3ccf63427ac"
+      "sha256": "c8a1d447db43af3b3cd5082e3abbacc6009f4254701ca0800718795d353af56d"
     },
     {
       "externalSetId": "ex2",
       "cardCount": 100,
-      "sha256": "36edb55ea06053380fea941c1123a8babf5cd894d142c35435e8de41b7ce85eb"
+      "sha256": "4214d835e481ae7aa71f3f58ba048f86c3f864bdccd74e18af921e097f9d85b0"
     },
     {
       "externalSetId": "ex3",
       "cardCount": 100,
-      "sha256": "fe58777d5c26aba5b68c3cee95a1d7c5ed5cf3f2d1d3eb8f2e99d2cbe2d6c015"
+      "sha256": "bad3a94922adb152134a9b421f5863c9ba50d47ae1b917e8559a59baee751ece"
     },
     {
       "externalSetId": "ex4",
       "cardCount": 97,
-      "sha256": "89492b2a43c290879ccd1fc081fb5ca3e8a124b7209bb2ea2b03b285765ac155"
+      "sha256": "bfd84ee9cfc2d3b7dd14eefefb6b8cf04c759abed101778c4a29ccb1d92a59a4"
     },
     {
       "externalSetId": "ex5",
       "cardCount": 102,
-      "sha256": "a3b4d6724f84ef32d07a883d1c15b70e1cea24eb62ffea4147ebb3a4b2be2120"
+      "sha256": "45e215a77ba91c7beb2d7ae277b35fc3f273a1da4ea911176ac2b99109fa29dc"
     },
     {
       "externalSetId": "ex5.5",
       "cardCount": 5,
-      "sha256": "f067b035fb168ecbd342503fef0bb05de62c0de041e68f8cf5dccb419285cfc8"
+      "sha256": "fb38c98aff4c70da04d2a91f3f766aefba53048e57852320c3bbca46e48e6b76"
     },
     {
       "externalSetId": "ex6",
       "cardCount": 116,
-      "sha256": "1ac580a79195ce78c2cb26cd8b3cf4396d0f23a5969d96ddcee856006c2497e1"
+      "sha256": "b008ce773a6286a9bc2652f97bc9b3249ea4a77071e04d6618cdb7cc6ab9575f"
     },
     {
       "externalSetId": "ex7",
       "cardCount": 111,
-      "sha256": "b74fe876c3ca2fb5dbb941f13d476d3bc047591d5ed03e2bfcb3d69832135a6e"
+      "sha256": "9986eae445111e088b22e22c389e2c4bd459dd6a35da2cf20342aeb864575b97"
     },
     {
       "externalSetId": "ex8",
       "cardCount": 108,
-      "sha256": "af28d586f1f7b9a71201338b1b44e394cce5cac5e50e5c2aefdee995e6cde226"
+      "sha256": "6c05e581884e471511c372dd462f979044dee0b088f77a71658b78de111c29c6"
     },
     {
       "externalSetId": "ex9",
       "cardCount": 107,
-      "sha256": "8158708e560ade55eab614d27bf99104c24fddaa42acda727698bed3147e744a"
+      "sha256": "8a9e0e4400001dbe5e5a8bd21bdf4b2eb26c7fe60b73095ef589619231679da7"
     },
     {
       "externalSetId": "exu",
       "cardCount": 28,
-      "sha256": "eb9ab01eda1d2cc2288d34e7e3aa40200d30172c9c41317662bd8ce57cf8debf"
+      "sha256": "37f34c35c31486458f6cefea818a926a7c2dfc0d2202f6193c7af9ba4f03f534"
     },
     {
       "externalSetId": "fut2020",
       "cardCount": 5,
-      "sha256": "ef67855f73d467321d42883c19f8da434cb0a5bd7322fae0364fa240512ed30f"
+      "sha256": "fcc0358e99bdb3cc0e2007133f3f3b999be5ce4dec0965064772e520f604f16a"
     },
     {
       "externalSetId": "g1",
       "cardCount": 117,
-      "sha256": "a0b85546dd21e1378aec9d5892cb88f9521720188beba9a0ba3b1f23d8e90fd7"
+      "sha256": "d2199dcf0779af599b17db2c10ac486c42db2e0ff7db64e6b0e0cb9d3969a043"
     },
     {
       "externalSetId": "gym1",
       "cardCount": 132,
-      "sha256": "13a43998c85a7d657ae2a49072608548f5780c5668846b8e8fedf2f601947232"
+      "sha256": "da6a102a6649a252d5a14e0f75dfeeec0da28587e7d92cc9a2cf324ffd51ba97"
     },
     {
       "externalSetId": "gym2",
       "cardCount": 132,
-      "sha256": "ae7257c0ec9226c045fa4e3ccfe83fc66b6ac569ae9edc9d0eff6b853306ca92"
+      "sha256": "3e0dad86bee1d05d40e3b413432697604a415cb7720b7aefae3fef847ec6d9c3"
     },
     {
       "externalSetId": "hgss1",
       "cardCount": 124,
-      "sha256": "c6e0037a379956f0417af4ad641d368b8d909bfea21d854309ac1201da70610a"
+      "sha256": "f8d9c88d51f5fa592009d0b0a1f83dd1dc4bd221d04de625979cb48a05efde69"
     },
     {
       "externalSetId": "hgss2",
       "cardCount": 96,
-      "sha256": "8ccb1ddd279ff0f17eb78ca1b8c02738117a609d9d3c7200b3528ac2dba513fc"
+      "sha256": "379bcab23f1e0ec2987b6772e42ab76654487797fb0252b7885d146f5339cb18"
     },
     {
       "externalSetId": "hgss3",
       "cardCount": 91,
-      "sha256": "f60e3f1b70b5bc0d8dab29089e4ac819638bcdb332448c2947172ff3a29f54ad"
+      "sha256": "1eec5da99ecbe35265d2ef06b0252082e225a91f75643e3de2de1f027bad6b17"
     },
     {
       "externalSetId": "hgss4",
       "cardCount": 103,
-      "sha256": "a09648cfa6734be36c9e94c22698e7f7438b1e063d3371b36133080cd85392a3"
+      "sha256": "a3502db633f4376352529b636c9cb140df0ece0417e1f4a681290f14437fbd97"
     },
     {
       "externalSetId": "hgssp",
       "cardCount": 25,
-      "sha256": "f111b6fa41feac76899672cace4c1650dc66036bebe6cff219c8ca545629a51a"
+      "sha256": "9bcabd50954496755d021a079e28a8dd67dc6e20b06db980707ea58f6370d2f1"
     },
     {
       "externalSetId": "lc",
       "cardCount": 110,
-      "sha256": "c32f9543a1db702b42bceff46915397b2174a1151ee1c8081fea8aa9b58f2d2e"
+      "sha256": "7ce083aa732807ca0055c77112d67529421e6b28c9ab981891d95a0abb539d49"
     },
     {
       "externalSetId": "me01",
       "cardCount": 188,
-      "sha256": "4002dbfbcb07001a78c7ae1443145115e2c819b42610eba92cd258c09842d45f"
+      "sha256": "c8ccfcd79e18d1af4c16776e3ce750cf96e0d4a48a7f517c343ef843c5ac6102"
     },
     {
       "externalSetId": "me02",
       "cardCount": 130,
-      "sha256": "3b39f05f2866f0299b2c2298edeb778af9fdc8bfc10f7079b2ae2d45ac0279c5"
+      "sha256": "b99b38448f16019bd413135acab88729ddab78bd55bc008046f07536ab1ac278"
     },
     {
       "externalSetId": "me02.5",
       "cardCount": 295,
-      "sha256": "ac32e6578f824d50be60ff7e8d74a43af5cb8ff9ed87b2596886c3bd3e398f40"
+      "sha256": "6c1e8d27702bc74a02c00b5346b33493216ace6a3ac5513c53bfa7e9af311e02"
     },
     {
       "externalSetId": "me03",
       "cardCount": 124,
-      "sha256": "468fe849fca8fd71862fc075166bdfb2e94efddcb685d513354cd69b285fe0f4"
+      "sha256": "1f8291247beecb6cead1b428c407d72ba8c8ff3ab9a84d8b508eda0f3dddefae"
     },
     {
       "externalSetId": "me04",
       "cardCount": 122,
-      "sha256": "33d1198811a7502fd17a7fb6ba59c98efbcc99e307719d496b872c8d062e7f15"
+      "sha256": "d51609a6ddd4ea90f47bfff454a502250bc7fe4aea3a06c4464e41108fa84ba2"
     },
     {
       "externalSetId": "me05",
       "cardCount": 120,
-      "sha256": "2ee710524799a27a14295b68fafc9ea022ca6e9111c3262d545cd2030dec4dbe"
+      "sha256": "994091753bb9f2671d55dd25f63030ba10eee4e54ae436fb238359f7499ffe05"
+    },
+    {
+      "externalSetId": "me06",
+      "cardCount": 141,
+      "sha256": "cc6c5f1b6214fdd5bd6b69cf0ac3e29c32cdb7bba2e19d3226b5e11ae882d4b6"
     },
     {
       "externalSetId": "mee",
       "cardCount": 16,
-      "sha256": "8979d999afe976c323dadeee2377d52efed2957a35a8f9162f3720f14be0bdda"
+      "sha256": "c9156c2f6725474d89b0546e2961fbfd7e22eb1e79e45ae3c20887ec5f7d7338"
     },
     {
       "externalSetId": "mep",
-      "cardCount": 112,
-      "sha256": "99b487632de3e3aef56870ce54790b9e7b562ce780ba6e490fc22f795371ba33"
+      "cardCount": 119,
+      "sha256": "bfe1f588238d1f9faee28667de88927d7e3a9d34f5913e1c3fb2b2dd08423641"
     },
     {
       "externalSetId": "mfb",
       "cardCount": 34,
-      "sha256": "0790a47f905558862ff19a1baf29ea1965515eb48f626f29bf04b98fafabaa4d"
+      "sha256": "875a7d27623298cb9e5b6f9b14610209b6f99760c000b3e0f25363d1e6533994"
     },
     {
       "externalSetId": "miscp",
       "cardCount": 1,
-      "sha256": "d3bdd0d4ce00886fd74ede5e08e2cf71df179497e3815275619aa7e796311e58"
+      "sha256": "0db05ad0f31ccbaf39596858863113157c69e67bab7194a9bdfd5ca543772219"
     },
     {
       "externalSetId": "neo1",
       "cardCount": 111,
-      "sha256": "200a980826f2f8e8bc43c8521e59f17f1cd5a9a883d0626dfdb2edb586fc5e85"
+      "sha256": "849c267870b78009f340907ceebdb1567a5b27c1cba2815d93f2f8797c96e9bd"
     },
     {
       "externalSetId": "neo2",
       "cardCount": 75,
-      "sha256": "b39b8953e3935a7ae2f1782e55b32de25e7dbce2f36de3dd1e78845a0b2c595f"
+      "sha256": "0eaec54a13294b526e3a2f899d74f2fbe1488c5ed0c779864d148d130730d749"
     },
     {
       "externalSetId": "neo3",
       "cardCount": 66,
-      "sha256": "a96eac676ab47b72e3f445eccc315d93b38480057f66b0f392fc974976039180"
+      "sha256": "ecdddf409cb732d58ad64b05232cef32907fe04ec4e760edd906f067099e74b7"
     },
     {
       "externalSetId": "neo4",
       "cardCount": 113,
-      "sha256": "2cf0e9ab67ba355cb4bc6a8060ecd68763b3b78f56aab35f4d8df3bf08fdcc9f"
+      "sha256": "54341fd840287884e886d7193b5cfc20e455bd557d33967ee1748581c7eeef05"
     },
     {
       "externalSetId": "np",
       "cardCount": 40,
-      "sha256": "6abfb24a2a51cbcca826d7cec1dfd7a253bca5f0af969e322619af0d394f7cd7"
+      "sha256": "ceb5b5a62921b3ed0ec4df0ec88fbe27c68a2950d3b47f4151ea97645cdf03e0"
     },
     {
       "externalSetId": "pl1",
       "cardCount": 133,
-      "sha256": "b304f7808fb882e22a3a84c6a037593ca838ea294447b584b8854cb24913050f"
+      "sha256": "a70111cba846a9c97a8bf538ecab8411d42b7a50bd4484ad0f31d7f18e02e0da"
     },
     {
       "externalSetId": "pl2",
       "cardCount": 120,
-      "sha256": "ae2a5a47f09b54077eeed8f4d61e9d16b906b8fbc94643a90c793655cbd425e0"
+      "sha256": "f38366a25c6427dbf1dfd74bb7e497e724981b13e596dda917c2e6bc86759e8f"
     },
     {
       "externalSetId": "pl3",
       "cardCount": 153,
-      "sha256": "c9dbf8322e47a86948946e9e8e5643263ef20d9326a62bd94d77dab8c030080f"
+      "sha256": "3b44d1adcf5b2cf4340c2da03bb5398127d9f3361208aef29ec820138c96cc17"
     },
     {
       "externalSetId": "pl4",
       "cardCount": 111,
-      "sha256": "3dd05099e24bdf7c50286096ee7d0f3e5b3c5f167595af28796d9b4a25d0b1d4"
+      "sha256": "e910fe3d71bae51ac3f0ff6404f381cb1f7992d3bf23948042beb815190a67a9"
     },
     {
       "externalSetId": "pop1",
       "cardCount": 17,
-      "sha256": "ebcb5f59a5b0f06d41c6881392bcf7279906b8b7ce974720356629fb53938185"
+      "sha256": "7ed9c9f741c83592449b5e879b2b06553b62eac59ee10d4f23804d46d399c928"
     },
     {
       "externalSetId": "pop2",
       "cardCount": 17,
-      "sha256": "d551f3acfea902a19fb561471886aa0c6554687d340498b38ea8023cd6f404e0"
+      "sha256": "43a6beb93753f573e274b97a849d3957584360339380a97c25a969eb7c25a4a9"
     },
     {
       "externalSetId": "pop3",
       "cardCount": 17,
-      "sha256": "080c0644a182598bcaed3bd645945a6814eb3b0e9d6fb25b9c79681bfe007ee4"
+      "sha256": "0f3e89fe89589739f935c8db62e47dab4cd38308dc791335593f3a64c9dda0fd"
     },
     {
       "externalSetId": "pop4",
       "cardCount": 17,
-      "sha256": "5ee77dd2023968dfb79979a5adfc91244573609837e797e42e97ea637b882d13"
+      "sha256": "5cbcc59d32243236fa9567a5770d760b2e852a464133155659f96023c634c287"
     },
     {
       "externalSetId": "pop5",
       "cardCount": 17,
-      "sha256": "f52409c3da8b7b9846b0e629736befff7fba2de17e8ca4a8601740801c4609d2"
+      "sha256": "561fd2e02016f9261b9405367470519a70040e238f0fbb2e4410cc67569af01a"
     },
     {
       "externalSetId": "pop6",
       "cardCount": 17,
-      "sha256": "80f4200c8133d972953856583983b31d7750abfa0e18542a7a313867a5c29cc3"
+      "sha256": "dcd47e26a8624e17bcee064c1ec3b9b99a7cced627339ba40e524f6b36d4e29d"
     },
     {
       "externalSetId": "pop7",
       "cardCount": 17,
-      "sha256": "4b037097d9b3338c452e09b7cd726f4390e1f125326159355bb11585cefefbec"
+      "sha256": "f2148c5fe80802d7d06c82ac27fa3f9c0616e5370579b4cb7cfea2d239a4ca93"
     },
     {
       "externalSetId": "pop8",
       "cardCount": 17,
-      "sha256": "bb9bda830c8e61bb4acb62e72d8303ed0c747b64fb7e0c421fc3331e8dc77fbe"
+      "sha256": "bad7491d0c946abd0b148742a97dc0d28794747b6d57282fb7cd915f86f4edc9"
     },
     {
       "externalSetId": "pop9",
       "cardCount": 17,
-      "sha256": "37d4fc6ba1155f3983a18bb9405a21018cae3cc903aa4f74a708f1c6ecabc2d4"
+      "sha256": "ee0e3e541c70ac55b2899a54d81574fafad1a4f67249f358c78ef69d326ed5a4"
     },
     {
       "externalSetId": "ru1",
       "cardCount": 16,
-      "sha256": "4d192117623c710826dd6d2c30021f1084b08f21b34d6f305be9aa60bd7cd847"
+      "sha256": "a15d6135b1b2be20bcbe49320c4a925b9b6ed84b67192aed37eb3cd321a3a502"
     },
     {
       "externalSetId": "si1",
       "cardCount": 18,
-      "sha256": "73338971869aaca51a59379df4229c783305c99b6a325c38462dfe07a7bdc576"
+      "sha256": "00f5a92d835e78a58fb5919bc04dfb509972ddf3c2a7a8e9f17dcb29cd408792"
     },
     {
       "externalSetId": "sm1",
       "cardCount": 172,
-      "sha256": "31143574ecc6fdd03dd0bd1a780be4839d6f87e0b866dbd2fb988a7a9d389f55"
+      "sha256": "dbd8d699be581fa1af940a9582aa158356673c86e03c934f19af89ff5aa171cf"
     },
     {
       "externalSetId": "sm10",
-      "cardCount": 234,
-      "sha256": "612eced61fb7a6d40b289147ee66b91f4856f6819ca1b0d45a9ebf3d09393ca5"
+      "cardCount": 235,
+      "sha256": "215de5fce4f718da4989d388a0f621f0a52c098009172016944c5487002372c3"
     },
     {
       "externalSetId": "sm11",
       "cardCount": 258,
-      "sha256": "7c2c4cc552f41d53d7c6d7e413c2501eeee989b16e82b50c1da867273c420f9d"
+      "sha256": "48f56cebcf00d65e46daf115e254bdc25cb7f7beb6d18234c1f43e97a3391805"
     },
     {
       "externalSetId": "sm115",
       "cardCount": 69,
-      "sha256": "7939810c0ccb8cb26a8fec810244fa16a5403a19f662f8f13073647b5f4fe494"
+      "sha256": "58b00bb6801b346f2f788204571d0f7fc9e910e6bbc69d880b430f71b724c31b"
     },
     {
       "externalSetId": "sm12",
       "cardCount": 271,
-      "sha256": "27442acd153a55a718fe7d60a93c909740ab907d424d03c4044c9247da3adeee"
+      "sha256": "6f1b735896c42061de94d5afd04f17c1c0fbb43c6e316e3a70040f7f42b15846"
     },
     {
       "externalSetId": "sm2",
       "cardCount": 169,
-      "sha256": "1b9e60928fa5fd8613cbe610e24304a9ec9ecde9a5b37a0016f4446bb2126618"
+      "sha256": "bfe80216c73342c59c1b936fe02a829ca454275c407b9975b72f473a6752a5e3"
     },
     {
       "externalSetId": "sm3",
       "cardCount": 169,
-      "sha256": "b23c51851204b4406fd349839949c37dbe608de4b9652a1dec257329f8e5bce9"
+      "sha256": "b81f6eb4ca77ed419783e0393f5092d8a9ce4b7bf2b56ff2a089e4ac5e9b8453"
     },
     {
       "externalSetId": "sm3.5",
       "cardCount": 78,
-      "sha256": "c66a33ec0933499280423ecb72d1d040d49ae840a79165bf142a70b3de331d39"
+      "sha256": "5ffa48577d467219d13227d5f01af0f5e90923512d107b7ff97cf57cfe1c48cd"
     },
     {
       "externalSetId": "sm4",
       "cardCount": 125,
-      "sha256": "a8ba23225e17833130498610f0cdecd24e26cd7b810dad7833d7ba47ed271ac4"
+      "sha256": "1b6a1739918ab1f7e085840e1b6c5f3177781e92623125603e8b4ded1958d3fe"
     },
     {
       "externalSetId": "sm5",
       "cardCount": 173,
-      "sha256": "6e5a1f92e2aae087a41e7af5ccf94d080f598a679d7c513d213e75b9272b120d"
+      "sha256": "3b4f114cd84cbd005a7f25ce1dacf9d4ad4317c6385121e539c9818dace0fc48"
     },
     {
       "externalSetId": "sm6",
       "cardCount": 146,
-      "sha256": "ec1d541c3c7f33b1e6de3b9b6598ee47c5944790f19853f104588062388404cf"
+      "sha256": "73572857697b1af48cc82a8ee950bf0b921a8ede5296e30808a35207fc710833"
     },
     {
       "externalSetId": "sm7",
       "cardCount": 183,
-      "sha256": "f7157b51575aa1308c6e68b07dcd13fb75eca2e703bc0ccf33623404e80c05b8"
+      "sha256": "a1cf580e1f41a15db9f7f2ff355665d990d8e58b0672f2c4e255f5f549a87d2d"
     },
     {
       "externalSetId": "sm7.5",
       "cardCount": 78,
-      "sha256": "54228f8dd358b3c9e595202a68a09685239b772a17ba370287a0a1e79e0fa2b9"
+      "sha256": "2f3c6ac8a1a26db15b1a9b6b1e3777fefa5cfab91f8f3bc9d3814b3af1ba62a8"
     },
     {
       "externalSetId": "sm8",
       "cardCount": 236,
-      "sha256": "e6d7a742e530205ffd146e1f216672366f46f89c6704f1dcf22870ca9f279507"
+      "sha256": "94a60a02ca5b556592d24e1373be73063431c025cca75e8a7d6faa9c4709bbb8"
     },
     {
       "externalSetId": "sm9",
       "cardCount": 196,
-      "sha256": "f8986dfdcc6be342abe4db6df758085a854e581cae9d439c96f0b5d66ef8bcd4"
+      "sha256": "f4f81153cc7908ba3b0ab503c59ce6e81b98db7a2959e910529d31eafe8cb8ac"
     },
     {
       "externalSetId": "sma",
       "cardCount": 94,
-      "sha256": "980cba987b9ed15d9cb6eb168a50ae803ea03e1c2d180af2ef12353f88978f89"
+      "sha256": "55bfe225faf0314cbae16db4df74b1dc3f1cf59be953e3b7376ab6ecc69d796c"
     },
     {
       "externalSetId": "smp",
       "cardCount": 248,
-      "sha256": "d0645de907f876bb8be51f139217bb36578155ccdb2753faf494e6e0045aaaee"
+      "sha256": "2c3772c110fa715579253abc6d7a6d23e98cc19b50778b8802e76965d0a469b7"
     },
     {
       "externalSetId": "sv01",
       "cardCount": 258,
-      "sha256": "e862a617192b9cd201fb3dd294dc8eab816ff0a1fe1c2b538d59ce9f67ce065f"
+      "sha256": "b164393710a83d6ab6a60288c101f7567060184817018ccf7c86207d30847213"
     },
     {
       "externalSetId": "sv02",
       "cardCount": 279,
-      "sha256": "c9a9fca38d768e16803b10d01bfb08e6dcbfdc6da24655a73bdd959663ca1ee1"
+      "sha256": "a9ebc4d435398c83fb607a10feed1eab22de7ca275c707cff6f06ff1ca55bd11"
     },
     {
       "externalSetId": "sv03",
       "cardCount": 230,
-      "sha256": "e8ce3f85959bb8ff5aa947e5b38792cb9d557e9065dfc970113fb5319b113af6"
+      "sha256": "acc963cb3b5b824321e31188a13d71e858d52c0885a3d4f8cc20fc527bef52db"
     },
     {
       "externalSetId": "sv03.5",
       "cardCount": 207,
-      "sha256": "490b4bf2ed6b6b661a4f9477506feb50f525d145143376564f794f0f8f272d2e"
+      "sha256": "cdb0146678145aa1450862a048caf518ef8241bf0da49ad010368f84f00d2541"
     },
     {
       "externalSetId": "sv04",
       "cardCount": 266,
-      "sha256": "b58bcf720718df7af23def522cc8e4c56abb6b311ed3694ad143a6c2a7a7bf6a"
+      "sha256": "f749dae52b63077e4c074a26d80678a4e7d9048b7ac8bbedf9e53af0150ecb64"
     },
     {
       "externalSetId": "sv04.5",
       "cardCount": 245,
-      "sha256": "aa0aea9b703ded48e84f005b42c575f978de865922a865eb6f2e4e8ac6e984a8"
+      "sha256": "bc810aea858e00c9a9629500153366ab2a7fc884552739176b9c72885b70aeb5"
     },
     {
       "externalSetId": "sv05",
       "cardCount": 218,
-      "sha256": "1542c0e1b04edc6b12f7bb9d395bb47b752fee6026793f8c52b5bde53e75fffc"
+      "sha256": "c1d770dd6535d3dfee61877ea7f2f4f725eb51deaff4d6b3bb402a15a9007f44"
     },
     {
       "externalSetId": "sv06",
       "cardCount": 226,
-      "sha256": "b6b0ba6430c086ad2324caea397aa82c46439fb2bebba48b02ab95e572f10088"
+      "sha256": "a7fe144feac1eedf8fc6c6bb59a9ebffa97d7fc52c1566ff4c90df722c10877d"
     },
     {
       "externalSetId": "sv06.5",
       "cardCount": 99,
-      "sha256": "db72101a9bf76c5e2515740ad56a257896e9eb0eca04ff4205749abfa4e4c905"
+      "sha256": "556b37dbf0a88386878a847117472fd9d96c4ec9dc3b0a717e6bc163b9326a79"
     },
     {
       "externalSetId": "sv07",
       "cardCount": 175,
-      "sha256": "86550c061864e3a494b1ec8c7ee5a9e2706530c1d777eb982b659e7dccd072aa"
+      "sha256": "2f545a022e9fc514992dbb91f8f2e695854b9330c375424d15df1c87e6c6d778"
     },
     {
       "externalSetId": "sv08",
       "cardCount": 252,
-      "sha256": "f1046a991e5893186dd9594b9f4136379c7f3faa417fede57634f0054b0489de"
+      "sha256": "a6e672ca13b94744ab7801b92b6056da173971fc870c1f22978242eec1e93e13"
     },
     {
       "externalSetId": "sv08.5",
       "cardCount": 180,
-      "sha256": "197cc881d4aee46d38679d84d9a4ee958a7007e91c6ade9573c6493c77728f44"
+      "sha256": "54a5d4697542aeff512a2d790f6daa590ab0652e2c1ac6678fa0b498e72ffd41"
     },
     {
       "externalSetId": "sv09",
       "cardCount": 190,
-      "sha256": "97bdd8a09b79cf29f7d0e385a764f3f6937094e74036ed9ebc7aa763c2feeffd"
+      "sha256": "1bbe7f868e5e48ba10bddaa35a91ef991c77edffeb2d41467a5eeb7631726dca"
     },
     {
       "externalSetId": "sv10",
       "cardCount": 244,
-      "sha256": "894f390408f57ef72c82230e0b5802aeacb5705d0e592c5ca383b09d536dd392"
+      "sha256": "3f2c1385a5123192d328a51231a94f37469ef06c571bc38c125f146d3d5012dc"
     },
     {
       "externalSetId": "sv10.5b",
       "cardCount": 172,
-      "sha256": "adc6466b5854381291a193821c42c29dfb266ee17e5fb1e900022031b72d838d"
+      "sha256": "b00377e2719fb8a93d1ae9fd3d1187c6badedfdadbe30e13431cefe805014597"
     },
     {
       "externalSetId": "sv10.5w",
       "cardCount": 173,
-      "sha256": "1da4365b4c1760899e21e89ddc225b4721f84387593e6a4a9f91b87d7d226f56"
+      "sha256": "07a4587a3c75fb3f803bdd29c19debfb6b967c4c341621bd57d5f25feb157965"
     },
     {
       "externalSetId": "sve",
       "cardCount": 24,
-      "sha256": "0376b8f34f96287074b8fe9a47c8fc794798435fad60eb46a0f53cbf7691fbe8"
+      "sha256": "a1ea8e6f3ac81e07b3690354a815813f0fb40410ea9aa7e8eb8ea63bb2a8e70d"
     },
     {
       "externalSetId": "svp",
       "cardCount": 226,
-      "sha256": "39ab4d554ccabffe959fd4d4f3943562a2044154c98f05b0f6c66e62d54ed048"
+      "sha256": "01e56f1bc47555591f77f6183d17e2f80914a289344d9746c20a10f5a2791689"
     },
     {
       "externalSetId": "swsh1",
       "cardCount": 216,
-      "sha256": "634e723f18fd9aa6ee1ae786faf3d8c31ee96d90edd68338705df7c018b4447f"
+      "sha256": "14761a6eed575925564c23f3b04b78d69f48abf2e9db7c335364d061c0ca5b25"
     },
     {
       "externalSetId": "swsh10",
       "cardCount": 216,
-      "sha256": "9167a8428271103bd88aeefa6b0d152ed0bd832521ca08df60e7286757654471"
+      "sha256": "d91c73fd1284b8ddc17eff1a9d729e2cc5b061f41c7b70626e67db19e28a982e"
     },
     {
       "externalSetId": "swsh10.5",
       "cardCount": 88,
-      "sha256": "dfc290930354d7364cca16f8ee1c1897114d64e6e0512e2c7f27984c5974fd97"
+      "sha256": "30f0f4366ba0c3236af0d9b143ebdd68a58c42bb0a00bd6a613e5234bf1a2efd"
     },
     {
       "externalSetId": "swsh10tg",
       "cardCount": 30,
-      "sha256": "6036e961cb11fdca5e5fa61f4378d6602f8f21e4ef7d041ec9079e7ed2450624"
+      "sha256": "d92bb8942525c8237a9a41b42120425fd11c648e1e93744065143a79045b1ca7"
     },
     {
       "externalSetId": "swsh11",
       "cardCount": 217,
-      "sha256": "e9c5039d4d29f339906cc8d2a1ab5839640570904a8c62e7fa12c12de6b0c3da"
+      "sha256": "cf75e4a32e6ee204c5f97631a74574b66350fba52bcd0c37d5d5376ff7258366"
     },
     {
       "externalSetId": "swsh11tg",
       "cardCount": 30,
-      "sha256": "f3ebea148212855ce1c159642a1042e084821a66bd4fa0ba731ca00c3f1058f5"
+      "sha256": "89581772f4fc8b98cd46e556e9d270ad9a22bef63c9b49c2115965047821e830"
     },
     {
       "externalSetId": "swsh12",
       "cardCount": 215,
-      "sha256": "c90468b46f166ee450c796f833c088a6496316460a1a478b0138e8e55e2781ff"
+      "sha256": "abdebd40b279ecfe80dbd2ff080db2501bd1cb33d6fc2802d492692b87e254c5"
     },
     {
       "externalSetId": "swsh12.5",
       "cardCount": 160,
-      "sha256": "616158d88e20aaad68d728b15fea77a55cbc05d7b07039e250b7c236eb5b9b97"
+      "sha256": "11bd38ba944a91fd24c4795c3d2e3a4a71dc12dce3ae686d83d2cf1333528d4f"
     },
     {
       "externalSetId": "swsh12.5gg",
       "cardCount": 70,
-      "sha256": "481c392d74ad5f1aa452b5e0ed724a3a8609d7ab0dacb8cc3471c907ef50f7fc"
+      "sha256": "172baac4b6c7e5dabb301366aa95956505e898c92307bd77e3a54a7316bdc917"
     },
     {
       "externalSetId": "swsh12tg",
       "cardCount": 30,
-      "sha256": "cad7da19cabe54b8380023767241059872e01894dfc95e586a74b5dd79a42bdf"
+      "sha256": "dde0dc2d753794b280aba246adc2bddd06c49c0226a1c668f9b608871491e5de"
     },
     {
       "externalSetId": "swsh2",
       "cardCount": 209,
-      "sha256": "b62070a7dcbbda7084760205541dded73fbf381c94afdfdccd924a4650bb52dd"
+      "sha256": "3323fcd3abaebdea38f041b0214d1b80a5ad90b586c933bf9624fef79bad394d"
     },
     {
       "externalSetId": "swsh3",
       "cardCount": 201,
-      "sha256": "e049aef03d00128218722dc6f57d41590d412e1ddc2c751faf640c2247329bf5"
+      "sha256": "b36580dce5dd9559b27f566a9645a8f4f4d952d4c32c55cba91e573665d793bc"
     },
     {
       "externalSetId": "swsh3.5",
       "cardCount": 80,
-      "sha256": "b2698ee55f312167f91193f9d82b2b223446201a5e54f8a053a1c31da261d4e6"
+      "sha256": "4c7adff4b0c991c061f2d202f0bb384f2571d8e6f64964993d4468ff6dc41625"
     },
     {
       "externalSetId": "swsh4",
       "cardCount": 203,
-      "sha256": "f2cb10bbbd4f5c6aa65ac854443594299f15c9bb7499363c3cfecd742707861f"
+      "sha256": "6e2514b6b19dc03ad24df5de1ee7f9c66042f554407eff4641dfeda78e43fe27"
     },
     {
       "externalSetId": "swsh4.5",
       "cardCount": 73,
-      "sha256": "4cec97f852a2b55ca2ef1beaca73b052339aad9b63fa8b1863ee41aeb5a2a781"
+      "sha256": "0221c279d13a9bd3d655f8b0bfcbb6982ec73fcada66f81188b4ab6682ebf5c2"
     },
     {
       "externalSetId": "swsh4.5sv",
       "cardCount": 122,
-      "sha256": "3c1489028eef4b34d0aa724b9263ccea923a11946be0de60c37aada35b1e1bfb"
+      "sha256": "f22aea5cf2e74b3e1dd8152155a7c2385c7c79a0dc12a74aeb2e062af3c2927b"
     },
     {
       "externalSetId": "swsh5",
       "cardCount": 183,
-      "sha256": "f3651fece48f9f713fa503b272b478ad411fc6960bee414d70339759c8a2c423"
+      "sha256": "b597c97b94aaf90800af30bb3d9bcd6abedbb66671e2f3a32a54417c1c7e3b39"
     },
     {
       "externalSetId": "swsh6",
       "cardCount": 233,
-      "sha256": "d06db1f13467314ebbc5b04586e165b48f3af510ba9f479162b64825369064c0"
+      "sha256": "733c370b80e4f50669f2efcbba7fc25a1734c07684ab460898c4e53c7eb9800b"
     },
     {
       "externalSetId": "swsh7",
       "cardCount": 237,
-      "sha256": "d9f3ac4bb2c7f8d045e6468ea578d3c99b957eaa564416871b73c8478fde64ec"
+      "sha256": "116bebabd127f7245b56cb61bf58d69bba439f8f3cf0f36578b801684c4caec8"
     },
     {
       "externalSetId": "swsh8",
       "cardCount": 284,
-      "sha256": "25826d64bc6cd592441c32fccb79b60f3b99607a97dd1b65e39f607086d92611"
+      "sha256": "7b5ef200ea69c01bfe526cad755e1d9b4c971a7b8f63d2a5788915235f108fcd"
     },
     {
       "externalSetId": "swsh9",
       "cardCount": 186,
-      "sha256": "99bb7652ca6bd753c87c8195860e61b6e431a394ca60eeb25a720491a0bf5d70"
+      "sha256": "ae20b380658bb0179c2ee538fefde92bf299642184a79c86fb0814cd7638c73a"
     },
     {
       "externalSetId": "swsh9tg",
       "cardCount": 30,
-      "sha256": "1499a04f22ed1808fef29e95a1ab04425c1d33b099427326fe80829253a6782d"
+      "sha256": "2a4ae14893395e3fa2bc0d31c45856d85984b373d4d8bc8de0786d894f60cd7c"
     },
     {
       "externalSetId": "swshp",
       "cardCount": 307,
-      "sha256": "58498a5ff7eb679006198ee05ba6c9697f6092a5aaced57e6fa10e6d7bceb942"
+      "sha256": "68b1dd615a4241cdbe6e3242eff85d0b866ac7810004b5ed7aad5aa655d05da6"
     },
     {
       "externalSetId": "tk-bw-e",
       "cardCount": 30,
-      "sha256": "f2007a537ce7f455966c13b2ce04da33fd0375efc51d01628d049423c5f42c8e"
+      "sha256": "01360e16131397d668ec49c2557ab422cfd739fff5ea3607219c300f9b95a28c"
     },
     {
       "externalSetId": "tk-bw-z",
       "cardCount": 30,
-      "sha256": "b8ab6b9c8a76e0b0eff637f850d59869b49525119bc4a9a4e33626c05171aae9"
+      "sha256": "2a4dc0915534bd96ad9f427e9ace16e63e7d00f213c575c28d604d199dd8ad11"
     },
     {
       "externalSetId": "tk-dp-l",
       "cardCount": 11,
-      "sha256": "a73abee12b09c5f5c569fa5fe3cafc1b19428288a2796c37fda1fc38bc6defbd"
+      "sha256": "117fb0410b8da29ddf89c4d1874db5b68dc543dd53ed579bad495908b7fe3e44"
     },
     {
       "externalSetId": "tk-dp-m",
       "cardCount": 12,
-      "sha256": "20c21decb252cb91d54fd887d730fa6df489d9ffe9ad1e3f3c9fea82346adb0b"
+      "sha256": "11de096a9c46f6da7f4d1889aa321e71bfc947275f1321207fc8207e6da2d2ec"
     },
     {
       "externalSetId": "tk-ex-latia",
       "cardCount": 10,
-      "sha256": "8ef5605716a964b57e4b3b42477a27c322a1b9b3c2be397c3795b329e90eb9c8"
+      "sha256": "02580d877b42fce0244589a9eeaa68ba2c3879ad24a8317a99d874e7bcc2fcba"
     },
     {
       "externalSetId": "tk-ex-latio",
       "cardCount": 10,
-      "sha256": "4c44e23c4b5765a94c1d30098c60618e6a4bd2593c4a6b8e1a262ae0fe3825d7"
+      "sha256": "0977f19284d5b86cf86f41f62f9dac2e9c88d9a0fb3928df263d3c7cca9a50fe"
     },
     {
       "externalSetId": "tk-ex-m",
       "cardCount": 12,
-      "sha256": "295099aa0fc2f09ca22fc3a07184a46c13b15e8763065dc429cff1202e9b99de"
+      "sha256": "e29cdf693d209c2a629285c3987841a08436eda3983242e8909ad02fa095de69"
     },
     {
       "externalSetId": "tk-ex-p",
       "cardCount": 12,
-      "sha256": "5986880e0ed355148dd9931c8c0d26d0a32e37bcf71f094c06f3150e0bdb42bc"
+      "sha256": "ea9015dbfc13d5a45614849e840c467c1f17a75585006cf317386be8aff0c4c8"
     },
     {
       "externalSetId": "tk-hs-g",
       "cardCount": 30,
-      "sha256": "01c66e6a09a872171ecfc03e2e1bd53f9d216ce87ea2d7e2ad9ab7365ebb9489"
+      "sha256": "47f744fe61952864af72138e07406e5469f29756cb52b86c9a33363459dee424"
     },
     {
       "externalSetId": "tk-hs-r",
       "cardCount": 30,
-      "sha256": "019b579982da43392a643a12621805934dd83528ecdce92929f3cd1f926485c2"
+      "sha256": "d5ce206ed079f8b94e7163dec8086b33dc5ff36cb9595bed0af4ee7b3a543297"
     },
     {
       "externalSetId": "tk-sm-l",
       "cardCount": 18,
-      "sha256": "cb5d3df5fa6064497ace402657061a06001d31f8b0b7e86b14336515e3af9333"
+      "sha256": "1fcfd2f4e9a51b69a12bd11cb2feea4a4c7ef283eee533e808389fab9cea7e9f"
     },
     {
       "externalSetId": "tk-sm-r",
       "cardCount": 30,
-      "sha256": "978daab7ce38474e505d0475ef9066d4c4b64c3781829484d149d264e1431dc3"
+      "sha256": "e677b32e6cce69a8edaf978363de8f4f1695387533e892946de3fd6127c06ac7"
     },
     {
       "externalSetId": "tk-xy-b",
       "cardCount": 30,
-      "sha256": "d3005704cc43b8adb98c234a54997ff7dcae79038cf6b4c31a661d592211debb"
+      "sha256": "8eb91c24adb9084dcea05e9a8c4355b6417d8070021b084d942b78d779a5666d"
     },
     {
       "externalSetId": "tk-xy-latia",
       "cardCount": 30,
-      "sha256": "0feac5fc35943b58fa7109dfa0f93bf8f564ab68b6727866a0a4509dbd6ceff4"
+      "sha256": "12c071041f46c3209b21964ad879b720a0ef66ef3c194da763c41ddc47209ffe"
     },
     {
       "externalSetId": "tk-xy-latio",
       "cardCount": 30,
-      "sha256": "a78c859ab3509ef015f10e29ddfd314949bfe01bc2a048bc4c1aea0b70a02fc9"
+      "sha256": "39c4f78ee435c7afdd91125e72afaf0f515240445a4cc1f2b39afa8e2b230cc9"
     },
     {
       "externalSetId": "tk-xy-n",
       "cardCount": 30,
-      "sha256": "079c46be26e42eaf054d1a610b68ecb2a7dd834b943e152036d53b7186a86fac"
+      "sha256": "710c84e3af696f18cd92e477f381f8c5bb2bb3b212ffc9b0f21e15fa2c8afe5b"
     },
     {
       "externalSetId": "tk-xy-p",
       "cardCount": 30,
-      "sha256": "05b354dbb8a164103612501191e4e4f9676040e914acc9ca520586bf588b11b0"
+      "sha256": "8efc2a77ffaf7c48664f34f53b2a8745c3441ee76b7f51ee7ff2ee9c459fac0f"
     },
     {
       "externalSetId": "tk-xy-su",
       "cardCount": 30,
-      "sha256": "f8bedd7c1f43236182ea6632e564872364c5e58e7104597ef842118b49a14908"
+      "sha256": "2619e42ffacdab98733cbebdf6dffd68d89384d1cb4f1eb2b5002b02ffb96caa"
     },
     {
       "externalSetId": "tk-xy-sy",
       "cardCount": 30,
-      "sha256": "5909d0346bb7de07ac63a5eae0e70f0adfc252b9bee4d896dcd641e247d7aaff"
+      "sha256": "1a7af69453f19037d62217ea6220a5970de510b8ff4f093e0484cb3b82f8b848"
     },
     {
       "externalSetId": "tk-xy-w",
       "cardCount": 30,
-      "sha256": "bba6712cf37fb816c5f059834aef3d7bb60d8554ac226b08355c28145982e0eb"
+      "sha256": "2a4e7baef03067f016daad1dbdb665c1bdc49c1770e75b9c76c8860049cdc91a"
     },
     {
       "externalSetId": "xy0",
       "cardCount": 39,
-      "sha256": "6b2d1a174909187b392a8e1678674c43f660162c0aac5adc0cc5ddf07700f762"
+      "sha256": "3370832574b04f40abadf7e274c4080b8f4ef25851665ba146dc741ec0440fd8"
     },
     {
       "externalSetId": "xy1",
       "cardCount": 146,
-      "sha256": "a6e720155d501ac30e6f0d76ec3fd3dbca7ebaffa18aa106424c25f3a1388f8f"
+      "sha256": "37b8484436f0976978b56fc5561d1eb78998328d25d2896bfe3819fe2ddde1f9"
     },
     {
       "externalSetId": "xy10",
       "cardCount": 129,
-      "sha256": "10be75010c408f7f596b40de63943575398c476e5ce300bdbd9ea16dfeb9941c"
+      "sha256": "3d8c5d22205e1b2a896a70dd530aec4b192be0441fffdebc2810649d11f7db93"
     },
     {
       "externalSetId": "xy11",
       "cardCount": 116,
-      "sha256": "943d3e821f79366c2d35f3f37da6330aeefeec0301ca5a2f45feb7e7f63828e7"
+      "sha256": "ce2b65e7ced39d976a2f3c1ca3b4736948cf8e6d181d10d6519cc0e4dc78c5c3"
     },
     {
       "externalSetId": "xy12",
       "cardCount": 113,
-      "sha256": "112bae7fa56ce4faaaf4161b047f512e3e8e0ddfb274c64d54f2323b5b78c382"
+      "sha256": "b5876a27f7e51a544aff4c683a57f2cdb9ccd29169255d1a6d02c612fd0f3e12"
     },
     {
       "externalSetId": "xy2",
       "cardCount": 110,
-      "sha256": "e5e1d88f80e2982b87929bcec75b3216b2211389b05ade58c267d69343ab0751"
+      "sha256": "3005b2d5053d05b831205e83c759bf93fa47ae93a957b956707797d612d22d1a"
     },
     {
       "externalSetId": "xy3",
       "cardCount": 114,
-      "sha256": "382128e8939c2cfa55ab4d57049d61d4a48279e20425355452c7fc1808ef135c"
+      "sha256": "cf970f5e5fe1ec2b555e845714d15309b2286bf540a4139bdaa7b3f960e2ba3a"
     },
     {
       "externalSetId": "xy4",
       "cardCount": 124,
-      "sha256": "9c7c1b19ee8189301ab44decbae571681e7e09827b70c79a5242d25860455f7a"
+      "sha256": "4788eabded37d440533bdff10baa36f39616d159ee57c8b4cbf13318828ddb9b"
     },
     {
       "externalSetId": "xy5",
       "cardCount": 164,
-      "sha256": "bf862d6783ffed6315520781db0d9ba592cad210750fa0d5657d7d546def0cbf"
+      "sha256": "088e50a60785cfaf6dadea8cf491f45fa7dc7038517ec22f68e9f8146deb19a1"
     },
     {
       "externalSetId": "xy6",
       "cardCount": 112,
-      "sha256": "c116dfefed8cc9da4fbe95f675039e01f7485b77e3fd8a3d1a9d812e30269c26"
+      "sha256": "08565a7f73cb06ad66c74ce457c2770565207abbc55f5d273a5670f60a6c21ed"
     },
     {
       "externalSetId": "xy7",
       "cardCount": 101,
-      "sha256": "6dd683dcccfc1ff16b9306be416feab5968b69596006486887cc9777e4d9831b"
+      "sha256": "50384307a549eda154910fc6494e0871354129c3461a11c75e22d56431f78f73"
     },
     {
       "externalSetId": "xy8",
       "cardCount": 165,
-      "sha256": "779a13edacf74b519e02b0d299af6247f50a2746c485b41c3ca83f77bef7ca80"
+      "sha256": "fb812b6cf8aae2052b97cbf1a0ef8f812a5b4c8e455ca4053b564af1344171d2"
     },
     {
       "externalSetId": "xy9",
       "cardCount": 126,
-      "sha256": "703b54c13cadf615c332a9709eacaecc551a207adb0fdd105aa4ce18f78936cd"
+      "sha256": "a4995d3b6f6dec7a06306c9d9123314004568b890d9a6f6ff516ef61223392d7"
     },
     {
       "externalSetId": "xya",
       "cardCount": 6,
-      "sha256": "5f5a2024b95f00db95752e5029ffbb514f84efa2a3071ba50642c09c5239748d"
+      "sha256": "3af81b2ec7e3f14e157770849f968b1e71508c2e4057265dc691ac04ff458d7e"
     },
     {
       "externalSetId": "xyp",
       "cardCount": 216,
-      "sha256": "d7ad4300405b792f213e15f985a600d6121d667ed1a6360aef2038d2786d9046"
+      "sha256": "bc25aaca64f199a6d2a8d9b232a9bd790d5a585f3ca7f99c53a6e750e1a9d09d"
     }
   ]
 }
