@@ -1,0 +1,16 @@
+{
+  "artifactSchemaVersion": 1,
+  "providerId": "tcgdex",
+  "gameId": "pokemon",
+  "externalSetId": "miscp",
+  "sourceKind": "tcgdex-cards-database",
+  "datasetVersion": "2026-12-22.1",
+  "sourceRevision": "03ccd89777ab778e3be9bd97dc61a995fc0c56f3",
+  "cardCount": 1,
+  "cards": [
+    {
+      "externalCardId": "miscp-001",
+      "providerRarityValue": "Promo"
+    }
+  ]
+}

@@ -1,0 +1,576 @@
+{
+  "artifactSchemaVersion": 1,
+  "providerId": "tcgdex",
+  "gameId": "pokemon",
+  "externalSetId": "me06",
+  "sourceKind": "tcgdex-cards-database",
+  "datasetVersion": "2026-12-22.1",
+  "sourceRevision": "03ccd89777ab778e3be9bd97dc61a995fc0c56f3",
+  "cardCount": 141,
+  "cards": [
+    {
+      "externalCardId": "me06-001",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-002",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-003",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-004",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-005",
+      "providerRarityValue": "Rare"
+    },
+    {
+      "externalCardId": "me06-006",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-007",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-008",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-009",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-010",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-011",
+      "providerRarityValue": "Double rare"
+    },
+    {
+      "externalCardId": "me06-012",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-013",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-014",
+      "providerRarityValue": "Double rare"
+    },
+    {
+      "externalCardId": "me06-015",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-016",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-017",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-018",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-019",
+      "providerRarityValue": "Rare"
+    },
+    {
+      "externalCardId": "me06-020",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-021",
+      "providerRarityValue": "Rare"
+    },
+    {
+      "externalCardId": "me06-022",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-023",
+      "providerRarityValue": "Double rare"
+    },
+    {
+      "externalCardId": "me06-024",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-025",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-026",
+      "providerRarityValue": "Rare"
+    },
+    {
+      "externalCardId": "me06-027",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-028",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-029",
+      "providerRarityValue": "Double rare"
+    },
+    {
+      "externalCardId": "me06-030",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-031",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-032",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-033",
+      "providerRarityValue": "Double rare"
+    },
+    {
+      "externalCardId": "me06-034",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-035",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-036",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-037",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-038",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-039",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-040",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-041",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-042",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-043",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-044",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-045",
+      "providerRarityValue": "Rare"
+    },
+    {
+      "externalCardId": "me06-046",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-047",
+      "providerRarityValue": "Double rare"
+    },
+    {
+      "externalCardId": "me06-048",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-049",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-050",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-051",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-052",
+      "providerRarityValue": "Rare"
+    },
+    {
+      "externalCardId": "me06-053",
+      "providerRarityValue": "Rare"
+    },
+    {
+      "externalCardId": "me06-054",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-055",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-056",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-057",
+      "providerRarityValue": "Rare"
+    },
+    {
+      "externalCardId": "me06-058",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-059",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-060",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-061",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-062",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-063",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-064",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-065",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-066",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-067",
+      "providerRarityValue": "Double rare"
+    },
+    {
+      "externalCardId": "me06-068",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-069",
+      "providerRarityValue": "Double rare"
+    },
+    {
+      "externalCardId": "me06-070",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-071",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-072",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-073",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-074",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-075",
+      "providerRarityValue": "Rare"
+    },
+    {
+      "externalCardId": "me06-076",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-077",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-078",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-079",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-080",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-081",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-082",
+      "providerRarityValue": "Rare"
+    },
+    {
+      "externalCardId": "me06-083",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-084",
+      "providerRarityValue": "Double rare"
+    },
+    {
+      "externalCardId": "me06-085",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-086",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-087",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-088",
+      "providerRarityValue": "Double rare"
+    },
+    {
+      "externalCardId": "me06-089",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-090",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-091",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-092",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-093",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-094",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-095",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-096",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-097",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-098",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-099",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-100",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-101",
+      "providerRarityValue": "Common"
+    },
+    {
+      "externalCardId": "me06-102",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-103",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "me06-104",
+      "providerRarityValue": "Illustration rare"
+    },
+    {
+      "externalCardId": "me06-105",
+      "providerRarityValue": "Illustration rare"
+    },
+    {
+      "externalCardId": "me06-106",
+      "providerRarityValue": "Illustration rare"
+    },
+    {
+      "externalCardId": "me06-107",
+      "providerRarityValue": "Illustration rare"
+    },
+    {
+      "externalCardId": "me06-108",
+      "providerRarityValue": "Illustration rare"
+    },
+    {
+      "externalCardId": "me06-109",
+      "providerRarityValue": "Illustration rare"
+    },
+    {
+      "externalCardId": "me06-110",
+      "providerRarityValue": "Illustration rare"
+    },
+    {
+      "externalCardId": "me06-111",
+      "providerRarityValue": "Illustration rare"
+    },
+    {
+      "externalCardId": "me06-112",
+      "providerRarityValue": "Illustration rare"
+    },
+    {
+      "externalCardId": "me06-113",
+      "providerRarityValue": "Illustration rare"
+    },
+    {
+      "externalCardId": "me06-114",
+      "providerRarityValue": "Illustration rare"
+    },
+    {
+      "externalCardId": "me06-115",
+      "providerRarityValue": "Illustration rare"
+    },
+    {
+      "externalCardId": "me06-116",
+      "providerRarityValue": "Illustration rare"
+    },
+    {
+      "externalCardId": "me06-117",
+      "providerRarityValue": "Illustration rare"
+    },
+    {
+      "externalCardId": "me06-118",
+      "providerRarityValue": "Ultra Rare"
+    },
+    {
+      "externalCardId": "me06-119",
+      "providerRarityValue": "Ultra Rare"
+    },
+    {
+      "externalCardId": "me06-120",
+      "providerRarityValue": "Ultra Rare"
+    },
+    {
+      "externalCardId": "me06-121",
+      "providerRarityValue": "Ultra Rare"
+    },
+    {
+      "externalCardId": "me06-122",
+      "providerRarityValue": "Ultra Rare"
+    },
+    {
+      "externalCardId": "me06-123",
+      "providerRarityValue": "Ultra Rare"
+    },
+    {
+      "externalCardId": "me06-124",
+      "providerRarityValue": "Ultra Rare"
+    },
+    {
+      "externalCardId": "me06-125",
+      "providerRarityValue": "Ultra Rare"
+    },
+    {
+      "externalCardId": "me06-126",
+      "providerRarityValue": "Ultra Rare"
+    },
+    {
+      "externalCardId": "me06-127",
+      "providerRarityValue": "Ultra Rare"
+    },
+    {
+      "externalCardId": "me06-128",
+      "providerRarityValue": "Ultra Rare"
+    },
+    {
+      "externalCardId": "me06-129",
+      "providerRarityValue": "Ultra Rare"
+    },
+    {
+      "externalCardId": "me06-130",
+      "providerRarityValue": "Ultra Rare"
+    },
+    {
+      "externalCardId": "me06-131",
+      "providerRarityValue": "Ultra Rare"
+    },
+    {
+      "externalCardId": "me06-132",
+      "providerRarityValue": "Ultra Rare"
+    },
+    {
+      "externalCardId": "me06-133",
+      "providerRarityValue": "Ultra Rare"
+    },
+    {
+      "externalCardId": "me06-134",
+      "providerRarityValue": "Ultra Rare"
+    },
+    {
+      "externalCardId": "me06-135",
+      "providerRarityValue": "Special illustration rare"
+    },
+    {
+      "externalCardId": "me06-136",
+      "providerRarityValue": "Special illustration rare"
+    },
+    {
+      "externalCardId": "me06-137",
+      "providerRarityValue": "Special illustration rare"
+    },
+    {
+      "externalCardId": "me06-138",
+      "providerRarityValue": "Special illustration rare"
+    },
+    {
+      "externalCardId": "me06-139",
+      "providerRarityValue": "Special illustration rare"
+    },
+    {
+      "externalCardId": "me06-140",
+      "providerRarityValue": "Special illustration rare"
+    },
+    {
+      "externalCardId": "me06-141",
+      "providerRarityValue": "Mega Hyper Rare"
+    }
+  ]
+}

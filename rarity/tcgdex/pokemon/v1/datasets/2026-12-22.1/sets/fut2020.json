@@ -1,0 +1,32 @@
+{
+  "artifactSchemaVersion": 1,
+  "providerId": "tcgdex",
+  "gameId": "pokemon",
+  "externalSetId": "fut2020",
+  "sourceKind": "tcgdex-cards-database",
+  "datasetVersion": "2026-12-22.1",
+  "sourceRevision": "03ccd89777ab778e3be9bd97dc61a995fc0c56f3",
+  "cardCount": 5,
+  "cards": [
+    {
+      "externalCardId": "fut2020-1",
+      "providerRarityValue": "None"
+    },
+    {
+      "externalCardId": "fut2020-2",
+      "providerRarityValue": "None"
+    },
+    {
+      "externalCardId": "fut2020-3",
+      "providerRarityValue": "None"
+    },
+    {
+      "externalCardId": "fut2020-4",
+      "providerRarityValue": "None"
+    },
+    {
+      "externalCardId": "fut2020-5",
+      "providerRarityValue": "None"
+    }
+  ]
+}

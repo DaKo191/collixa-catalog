@@ -1,0 +1,60 @@
+{
+  "artifactSchemaVersion": 1,
+  "providerId": "tcgdex",
+  "gameId": "pokemon",
+  "externalSetId": "tk-dp-m",
+  "sourceKind": "tcgdex-cards-database",
+  "datasetVersion": "2026-12-22.1",
+  "sourceRevision": "03ccd89777ab778e3be9bd97dc61a995fc0c56f3",
+  "cardCount": 12,
+  "cards": [
+    {
+      "externalCardId": "tk-dp-m-1",
+      "providerRarityValue": "None"
+    },
+    {
+      "externalCardId": "tk-dp-m-10",
+      "providerRarityValue": "None"
+    },
+    {
+      "externalCardId": "tk-dp-m-11",
+      "providerRarityValue": "None"
+    },
+    {
+      "externalCardId": "tk-dp-m-12",
+      "providerRarityValue": "None"
+    },
+    {
+      "externalCardId": "tk-dp-m-2",
+      "providerRarityValue": "None"
+    },
+    {
+      "externalCardId": "tk-dp-m-3",
+      "providerRarityValue": "None"
+    },
+    {
+      "externalCardId": "tk-dp-m-4",
+      "providerRarityValue": "None"
+    },
+    {
+      "externalCardId": "tk-dp-m-5",
+      "providerRarityValue": "None"
+    },
+    {
+      "externalCardId": "tk-dp-m-6",
+      "providerRarityValue": "None"
+    },
+    {
+      "externalCardId": "tk-dp-m-7",
+      "providerRarityValue": "None"
+    },
+    {
+      "externalCardId": "tk-dp-m-8",
+      "providerRarityValue": "None"
+    },
+    {
+      "externalCardId": "tk-dp-m-9",
+      "providerRarityValue": "None"
+    }
+  ]
+}

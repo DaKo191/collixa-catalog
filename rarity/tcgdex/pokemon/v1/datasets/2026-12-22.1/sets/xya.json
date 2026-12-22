@@ -1,0 +1,36 @@
+{
+  "artifactSchemaVersion": 1,
+  "providerId": "tcgdex",
+  "gameId": "pokemon",
+  "externalSetId": "xya",
+  "sourceKind": "tcgdex-cards-database",
+  "datasetVersion": "2026-12-22.1",
+  "sourceRevision": "03ccd89777ab778e3be9bd97dc61a995fc0c56f3",
+  "cardCount": 6,
+  "cards": [
+    {
+      "externalCardId": "xya-107a",
+      "providerRarityValue": "Uncommon"
+    },
+    {
+      "externalCardId": "xya-24a",
+      "providerRarityValue": "Rare"
+    },
+    {
+      "externalCardId": "xya-28a",
+      "providerRarityValue": "Rare"
+    },
+    {
+      "externalCardId": "xya-54a",
+      "providerRarityValue": "Rare"
+    },
+    {
+      "externalCardId": "xya-55a",
+      "providerRarityValue": "Rare"
+    },
+    {
+      "externalCardId": "xya-92a",
+      "providerRarityValue": "Uncommon"
+    }
+  ]
+}

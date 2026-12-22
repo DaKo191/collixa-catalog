@@ -1,0 +1,52 @@
+{
+  "artifactSchemaVersion": 1,
+  "providerId": "tcgdex",
+  "gameId": "pokemon",
+  "externalSetId": "tk-ex-latio",
+  "sourceKind": "tcgdex-cards-database",
+  "datasetVersion": "2026-12-22.1",
+  "sourceRevision": "03ccd89777ab778e3be9bd97dc61a995fc0c56f3",
+  "cardCount": 10,
+  "cards": [
+    {
+      "externalCardId": "tk-ex-latio-1",
+      "providerRarityValue": "None"
+    },
+    {
+      "externalCardId": "tk-ex-latio-10",
+      "providerRarityValue": "None"
+    },
+    {
+      "externalCardId": "tk-ex-latio-2",
+      "providerRarityValue": "None"
+    },
+    {
+      "externalCardId": "tk-ex-latio-3",
+      "providerRarityValue": "None"
+    },
+    {
+      "externalCardId": "tk-ex-latio-4",
+      "providerRarityValue": "None"
+    },
+    {
+      "externalCardId": "tk-ex-latio-5",
+      "providerRarityValue": "None"
+    },
+    {
+      "externalCardId": "tk-ex-latio-6",
+      "providerRarityValue": "None"
+    },
+    {
+      "externalCardId": "tk-ex-latio-7",
+      "providerRarityValue": "None"
+    },
+    {
+      "externalCardId": "tk-ex-latio-8",
+      "providerRarityValue": "None"
+    },
+    {
+      "externalCardId": "tk-ex-latio-9",
+      "providerRarityValue": "None"
+    }
+  ]
+}
